@@ -1,11 +1,12 @@
 # Erkan Turgut
 
-> Erkan Turgut, İstanbul'da yaşayan bir yazılım geliştirici. Full stack web uygulamaları (React, Python, Java) ve yapay zekâ sistemleri (RAG, LLM, makine öğrenmesi) geliştiriyor. Microsoft Summer School stajında tamamen cihaz içi çalışan Türkçe bir RAG asistanı (Foundry Core AI) geliştirdi. Bu site onun projelerini, blog yazılarını, deneyimlerini ve sertifikalarını içerir. Site Türkçe ve İngilizce iki dillidir.
+> Erkan Turgut, İstanbul'da yaşayan bir AI Engineer. LLM, RAG ve ajan sistemleri geliştiriyor; full-stack geçmişiyle bunları üretimde çalışan ürünlere dönüştürüyor. Microsoft Türkiye AI Innovators staj programında tamamen cihaz içi çalışan Türkçe bir RAG asistanı (Foundry Core AI) geliştirdi. Bartın Üniversitesi Bilgisayar Teknolojisi ve Bilişim Sistemleri son sınıf öğrencisi (beklenen mezuniyet: Haziran 2027). Bu site onun projelerini, blog yazılarını, deneyimlerini ve sertifikalarını içerir. Site Türkçe ve İngilizce iki dillidir.
 
 ## Kişisel Bilgiler
 
 - İsim: Erkan Turgut
-- Unvan: Software Developer, Full Stack Developer, AI Engineer adayı
+- Unvan: AI Engineer (LLM, RAG ve ajan sistemleri · Python)
+- İngilizce: B1+
 - Konum: İstanbul, Türkiye
 - E-posta: turguterkan55@gmail.com
 - Durum: Yeni fırsatlara açık

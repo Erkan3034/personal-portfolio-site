@@ -9,6 +9,8 @@ const translations = {
       certificates: 'Sertifikalar',
       contact: 'İletişim',
       contactBtn: 'İletişime Geç',
+      cv: 'CV',
+      cvAria: 'CV\'yi indir (PDF)',
       menuToggle: 'Menüyü aç/kapat',
     },
     experience: {
@@ -16,7 +18,7 @@ const translations = {
       heading: 'Nerelerde çalıştım, neler öğrendim',
       subheading: 'Staj, serbest çalışma, kendi ürünlerim, eğitim ve topluluk çalışmalarım; en yeniden en eskiye.',
       seoTitle: 'Deneyimler',
-      seoDesc: 'Erkan Turgut\'un iş, staj, eğitim ve topluluk deneyimleri: Microsoft Summer School yapay zekâ stajı, ŞantiyeOS, serbest yazılım geliştirme ve daha fazlası.',
+      seoDesc: 'Erkan Turgut\'un iş, staj, eğitim ve topluluk deneyimleri: Microsoft Türkiye AI Innovators stajı, İSTKA stajı, ŞantiyeOS, serbest yazılım geliştirme ve daha fazlası.',
       current: 'devam ediyor',
       downloadCV: 'CV\'yi indir',
       entries: 'kayıt',
@@ -25,31 +27,32 @@ const translations = {
       badge: 'Yeni Fırsatlara Açık',
       ctaProjects: 'Projelerimi Gör',
       ctaContact: 'İletişime Geç',
+      ctaCV: 'CV\'yi İndir',
       scroll: 'Scroll',
       description:
-        'Modern web teknolojileri, Python, Java ve yapay zeka alanlarında kullanıcı odaklı uygulamalar geliştiriyorum. Her projede kaliteli kod ve mükemmel deneyim önceliğim.',
-      badgeRole: 'Full Stack',
-      badgeRoleSub: 'Developer',
-      badgeAI: 'AI',
-      badgeAISub: 'Enthusiast',
+        'LLM, RAG ve ajan sistemleri geliştiriyorum. Microsoft Türkiye AI Innovators staj programında tamamen çevrimdışı çalışan Türkçe bir RAG asistanı kurdum; full-stack tarafım ise bu sistemleri gerçek kullanıcıya ulaştırmamı sağlıyor.',
+      badgeRole: 'AI',
+      badgeRoleSub: 'Engineer',
+      badgeAI: 'Full-Stack',
+      badgeAISub: 'Ürünler',
     },
     about: {
       badge: 'Hakkımda',
       heading: 'Merhaba, ben Erkan',
       subheading:
-        'Yazılım geliştirme tutkum ve sürekli öğrenme isteğimle Full Stack, Python, Java ve AI alanlarında kendimi geliştirmeye devam ediyorum.',
+        'LLM, RAG ve ajan sistemleri üzerine çalışan bir AI Engineer\'ım; üretimde çalışan full-stack ürünler geliştirmek de işimin destekleyici tarafı.',
       downloadCV: "CV'yi İndir",
       storyTitle: 'Hikayem',
       story1:
-        'Yazılım serüvenim üniversite yıllarımda başladı. O günden bu yana Python, Java, React ve AI alanlarında yoğunlaşarak birçok proje hayata geçirdim.',
+        'Microsoft Türkiye AI Innovators staj programında, internete hiç çıkmadan cihaz üzerinde çalışan Türkçe bir kurumsal doküman asistanı (Foundry Core AI) geliştirdim. Türkçe için BM25 ve dense aramayı birleştiren hibrit bir retrieval katmanı kurdum ve sistemi uydurma ve tuzak sorularını içeren bir değerlendirme setiyle ölçtüm.',
       story2:
-        'Django ve Flask ile backend, React ile modern frontend geliştirme deneyimim bulunuyor. Unity ve C# ile oyun geliştirme projeleri de ürettim. PHP ile çeşitli web uygulamaları geliştirdim.',
+        'Bitirme projemde LLM ajanları için MCP tabanlı bir güvenlik katmanı üzerinde çalışıyorum: politika motoru, prompt injection tespiti ve denetim kaydı. Proje devam ediyor; tamamlandığında ayrıntılarını burada paylaşacağım.',
       story3:
-        'Yazılımı gerçekten severek yapıyorum — her projede hem teknik kaliteyi hem de kullanıcı deneyimini ön planda tutuyorum.',
+        'Full-stack geçmişim bu işleri gerçek kullanıcıya ulaştırmamı sağlıyor: İSTKA stajında geliştirdiğim personel yönetim sistemi kurumda, tıbbi cihaz servis platformum müşteri firmada aktif olarak kullanılıyor. Bartın Üniversitesi\'nde son sınıftayım (mezuniyet Haziran 2027) ve İstanbul\'da yaşıyorum.',
       shortTerm: 'Kısa Vadeli',
       longTerm: 'Uzun Vadeli',
-      shortTermGoals: ['Yeni teknolojiler öğrenmek', 'Açık kaynak katkısı', 'Daha fazla proje'],
-      longTermGoals: ['Yazılım şirketi kurmak', 'Mentorluk yapmak', 'Topluluğa katkı sağlamak'],
+      shortTermGoals: ['Bitirme projesini tamamlamak', 'Açık kaynak katkısı', 'İlk AI Engineer rolüm'],
+      longTermGoals: ['Güvenilir AI sistemleri kuran bir ekipte derinleşmek', 'Mentorluk yapmak', 'Topluluğa katkı sağlamak'],
       techStack: 'Teknoloji Yığını',
       seoTitle: 'Hakkımda',
       seoDesc:
@@ -114,7 +117,7 @@ const translations = {
       shareSub: 'Beğendiysen arkadaşlarınla paylaşabilirsin',
       copyLink: 'Linki kopyala',
       authorBio:
-        'Full Stack Developer olarak modern web teknolojileri ile kullanıcı dostu ve performanslı uygulamalar geliştiriyorum.',
+        'LLM, RAG ve ajan sistemleri geliştiren bir AI Engineer\'ım; üretimde çalışan full-stack ürünler de geliştiriyorum.',
       discoverPosts: 'Diğer Yazıları Keşfet',
       detailLoading: 'Blog yazısı yükleniyor...',
     },
@@ -166,7 +169,7 @@ const translations = {
     },
     footer: {
       description:
-        'Modern web teknolojileri, Python, Java ve AI alanlarında kullanıcı odaklı çözümler geliştiriyorum.',
+        'LLM, RAG ve ajan sistemleri geliştiriyor, bunları üretimde çalışan ürünlere dönüştürüyorum.',
       pages: 'Sayfalar',
       contact: 'İletişim',
       locationValue: 'İstanbul, Türkiye',
@@ -176,9 +179,9 @@ const translations = {
       privacy: 'Gizlilik',
     },
     home: {
-      seoTitle: 'Yazılım Geliştirici & Full Stack Developer',
+      seoTitle: 'AI Engineer — LLM, RAG ve Ajan Sistemleri',
       seoDesc:
-        "Erkan Turgut'un kişisel portfolyo sitesi. Modern web teknolojileri, Python, Java ve AI projeleri geliştiren Full Stack Developer.",
+        "Erkan Turgut — LLM, RAG ve ajan sistemleri geliştiren AI Engineer. Microsoft Türkiye AI Innovators stajı, çevrimdışı Türkçe RAG asistanı ve üretimde çalışan ürünler.",
       featuredTitle: 'Öne çıkan projeler',
       featuredSub: 'Canlıda çalışan ürünler ve yapay zekâ çalışmaları.',
       allProjects: 'Tüm projeler',
@@ -201,6 +204,8 @@ const translations = {
       certificates: 'Certificates',
       contact: 'Contact',
       contactBtn: 'Get In Touch',
+      cv: 'CV',
+      cvAria: 'Download CV (PDF)',
       menuToggle: 'Toggle menu',
     },
     experience: {
@@ -208,7 +213,7 @@ const translations = {
       heading: 'Where I\'ve worked and what I\'ve learned',
       subheading: 'Internships, freelance work, my own products, education and community work — newest first.',
       seoTitle: 'Experience',
-      seoDesc: 'Erkan Turgut\'s work, internship, education and community experience: Microsoft Summer School AI internship, ŞantiyeOS, freelance software development and more.',
+      seoDesc: 'Erkan Turgut\'s work, internship, education and community experience: Microsoft Türkiye AI Innovators internship, İSTKA internship, ŞantiyeOS, freelance software development and more.',
       current: 'ongoing',
       downloadCV: 'Download CV',
       entries: 'entries',
@@ -217,31 +222,32 @@ const translations = {
       badge: 'Open to New Opportunities',
       ctaProjects: 'See My Projects',
       ctaContact: 'Contact Me',
+      ctaCV: 'Download CV',
       scroll: 'Scroll',
       description:
-        'I build user-focused applications with modern web technologies, Python, Java, and AI. Quality code and excellent experience are my top priorities in every project.',
-      badgeRole: 'Full Stack',
-      badgeRoleSub: 'Developer',
-      badgeAI: 'AI',
-      badgeAISub: 'Enthusiast',
+        'I build LLM, RAG and agent systems. In Microsoft Türkiye\'s AI Innovators internship program I built a fully offline Turkish RAG assistant, and my full-stack background is how I ship this work to real users.',
+      badgeRole: 'AI',
+      badgeRoleSub: 'Engineer',
+      badgeAI: 'Full-Stack',
+      badgeAISub: 'Products',
     },
     about: {
       badge: 'About Me',
       heading: "Hi, I'm Erkan",
       subheading:
-        'With a passion for software development and a drive to keep learning, I continue to grow in Full Stack, Python, Java, and AI.',
+        'I\'m an AI Engineer working on LLM, RAG and agent systems, backed by hands-on experience shipping full-stack products to production.',
       downloadCV: 'Download CV',
       storyTitle: 'My Story',
       story1:
-        'My software journey started during my university years. Since then, I have focused on Python, Java, React, and AI, bringing many projects to life.',
+        'In Microsoft Türkiye\'s AI Innovators internship program I built Foundry Core AI, a Turkish enterprise document assistant that runs fully on-device with no internet connection. I designed a hybrid retrieval layer combining BM25 and dense search for Turkish, and evaluated the system with an eval set that includes unanswerable and trap questions.',
       story2:
-        'I have backend experience with Django and Flask, and modern frontend experience with React. I have also built game development projects with Unity and C#, and various web applications with PHP.',
+        'For my capstone I am building an MCP-based security layer for LLM agents: a policy engine, prompt-injection detection and audit logging. It is still in progress; I will share the details here once it is complete.',
       story3:
-        'I genuinely love what I do — in every project, I keep both technical quality and user experience at the forefront.',
+        'My full-stack background is how this work reaches real users: the staff management system I built during my internship at İSTKA is in active use there, and my medical-equipment service platform runs in production at a client company. I am a final-year student at Bartın University (graduating June 2027) and I live in Istanbul.',
       shortTerm: 'Short Term',
       longTerm: 'Long Term',
-      shortTermGoals: ['Learn new technologies', 'Open source contributions', 'More projects'],
-      longTermGoals: ['Found a software company', 'Mentoring others', 'Contribute to the community'],
+      shortTermGoals: ['Finish my capstone project', 'Open source contributions', 'My first AI Engineer role'],
+      longTermGoals: ['Grow in a team building reliable AI systems', 'Mentoring others', 'Contribute to the community'],
       techStack: 'Tech Stack',
       seoTitle: 'About Me',
       seoDesc:
@@ -308,7 +314,7 @@ const translations = {
       shareSub: 'Share it with your friends if you enjoyed it',
       copyLink: 'Copy link',
       authorBio:
-        'As a Full Stack Developer, I build user-friendly and performant applications with modern web technologies.',
+        'AI Engineer building LLM, RAG and agent systems, and shipping full-stack products to production.',
       discoverPosts: 'Discover More Posts',
       detailLoading: 'Loading blog post...',
     },
@@ -372,9 +378,9 @@ const translations = {
       privacy: 'Privacy',
     },
     home: {
-      seoTitle: 'Software Developer & Full Stack Developer',
+      seoTitle: 'AI Engineer — LLM, RAG & Agent Systems',
       seoDesc:
-        "Erkan Turgut's personal portfolio site. Full Stack Developer building modern web technologies, Python, Java, and AI projects.",
+        "Erkan Turgut — AI Engineer building LLM, RAG and agent systems. Microsoft Türkiye AI Innovators internship, an offline Turkish RAG assistant and products running in production.",
       featuredTitle: 'Featured projects',
       featuredSub: 'Products running in production and AI work.',
       allProjects: 'All projects',

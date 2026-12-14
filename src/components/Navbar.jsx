@@ -96,6 +96,17 @@ const Navbar = () => {
         ))}
 
         <div className="w-px h-5 bg-white/[0.08] mx-1" />
+        <a
+          href="/cv.pdf"
+          download="Erkan_Turgut_CV.pdf"
+          aria-label={t('nav.cvAria')}
+          className="inline-flex items-center gap-1.5 px-3 py-1.5 mr-1 rounded-xl border border-emerald-500/30 bg-emerald-500/[0.08] text-emerald-400 hover:text-emerald-300 hover:border-emerald-500/50 text-xs font-semibold font-body transition-colors duration-150"
+        >
+          <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2.4} aria-hidden="true">
+            <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14" />
+          </svg>
+          {t('nav.cv')}
+        </a>
         <LangToggle />
       </motion.nav>
 
@@ -175,7 +186,15 @@ const Navbar = () => {
                   </Link>
                 </motion.div>
               ))}
-              <div className="px-2 pt-1 pb-1">
+              <div className="px-2 pt-1 pb-1 flex flex-col gap-2">
+                <a
+                  href="/cv.pdf"
+                  download="Erkan_Turgut_CV.pdf"
+                  aria-label={t('nav.cvAria')}
+                  className="w-full py-2.5 rounded-xl border border-emerald-500/30 text-emerald-400 text-sm font-semibold font-body text-center"
+                >
+                  {t('hero.ctaCV')}
+                </a>
                 <Link to="/contact">
                   <button className="w-full py-2.5 rounded-xl bg-emerald-500 text-black text-sm font-semibold font-body cursor-pointer">
                     {t('nav.contactBtn')}

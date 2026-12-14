@@ -4,11 +4,11 @@ import { motion } from 'framer-motion';
 import { useLanguage } from '../context/LanguageContext';
 
 const ROLES = [
-  'Full Stack Developer',
-  'Python Developer',
-  'Java Developer',
-  'AI Enthusiast',
-  'Problem Solver',
+  'AI Engineer',
+  'LLM & RAG Systems',
+  'AI Agents',
+  'Applied ML',
+  'Full-Stack Products',
 ];
 
 const GitHubIcon = () => (
@@ -180,6 +180,19 @@ const HeroSection = () => {
                   {t('hero.ctaContact')}
                 </motion.button>
               </Link>
+
+              <motion.a
+                href="/cv.pdf"
+                download="Erkan_Turgut_CV.pdf"
+                whileHover={{ scale: 1.03 }}
+                whileTap={{ scale: 0.97 }}
+                className="cursor-pointer inline-flex items-center gap-2 px-6 py-3.5 min-h-[48px] rounded-xl border border-emerald-500/30 bg-emerald-500/[0.06] text-emerald-400 hover:text-emerald-300 hover:border-emerald-500/50 font-semibold font-body text-sm transition-all duration-200"
+              >
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2.2} aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M5 20h14" />
+                </svg>
+                {t('hero.ctaCV')}
+              </motion.a>
             </motion.div>
 
             {/* Social links */}
@@ -224,7 +237,7 @@ const HeroSection = () => {
                     <source srcSet="/img/erkan-turgut-336.jpg 336w, /img/erkan-turgut-640.jpg 640w" type="image/jpeg" sizes="(max-width: 640px) 192px, (max-width: 1024px) 224px, 320px" />
                     <img
                       src="/img/erkan-turgut-336.jpg"
-                      alt="Erkan Turgut — Full Stack Developer"
+                      alt="Erkan Turgut — AI Engineer"
                       className="w-full h-full object-cover block"
                       loading="eager"
                       fetchPriority="high"
